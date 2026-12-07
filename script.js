@@ -1,6 +1,50 @@
 const inventario = [
     
-    
+    { 
+        id: 60, 
+        nombre: "SNAPFIRE ", 
+        categoria: "chibis", 
+        precio: 144.00, 
+        imagenes: [
+            "Snapfire1.png",
+            "Snapfire2.png",
+            "Snapfire3.png"
+            
+        ],
+        descripcion: "",
+        tamaño: "12 cm",
+        tiempoProduccion: "",
+        material: "RESINA"
+    },
+      { 
+        id: 45,
+        nombre: "INVOKER", 
+        categoria: "chibis",
+        precio: 144.00, 
+        imagenes: ["INVO1.jpeg",
+                  "INVO2.jpeg",
+                  "INVO3.jpeg",
+                  "INVO4.jpeg"],
+        descripcion: "",
+        tamaño: "12 cm",
+        tiempoProduccion: "",
+        material: "Resina"
+    },{ 
+        id: 39,
+        nombre: "MARS", 
+        categoria: "epicas", 
+        precio: 350.00, 
+        imagenes: ["mars_2.jpeg",
+            "mas_1.jpeg",
+            "mars_3.jpeg",
+            "mars_4.jpeg"
+            
+        ],
+        descripcion: "",
+        tamaño: "15 cm",
+        tiempoProduccion: "7 dias",
+        material: "Resina"
+    },
 
     // CATEGORÍA: FIGURAS ÉPICAS
             { 
@@ -129,21 +173,6 @@ const inventario = [
         tamaño: "20 cm",
         tiempoProduccion: "10 dias",
         material: "Resina"
-    },{ 
-        id: 39,
-        nombre: "MARS", 
-        categoria: "epicas", 
-        precio: 350.00, 
-        imagenes: ["mars_2.jpeg",
-            "mas_1.jpeg",
-            "mars_3.jpeg",
-            "mars_4.jpeg"
-            
-        ],
-        descripcion: "",
-        tamaño: "15 cm",
-        tiempoProduccion: "7 dias",
-        material: "Resina"
     },
     { 
         id: 40,
@@ -182,36 +211,7 @@ const inventario = [
         tiempoProduccion: "",
         material: "RESINA"
     },
-        { 
-        id: 60, 
-        nombre: "SNAPFIRE ", 
-        categoria: "chibis", 
-        precio: 144.00, 
-        imagenes: [
-            "Snapfire1.png",
-            "Snapfire2.png",
-            "Snapfire3.png"
-            
-        ],
-        descripcion: "",
-        tamaño: "12 cm",
-        tiempoProduccion: "",
-        material: "RESINA"
-    },
-      { 
-        id: 45,
-        nombre: "INVOKER", 
-        categoria: "chibis",
-        precio: 144.00, 
-        imagenes: ["INVO1.jpeg",
-                  "INVO2.jpeg",
-                  "INVO3.jpeg",
-                  "INVO4.jpeg"],
-        descripcion: "",
-        tamaño: "12 cm",
-        tiempoProduccion: "",
-        material: "Resina"
-    },
+        
       { 
         id: 61, 
         nombre: "EARTHSHAKER ", 
